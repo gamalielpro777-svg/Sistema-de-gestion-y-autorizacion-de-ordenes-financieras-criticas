@@ -9,7 +9,6 @@ import securevault.consola.seguridad.LectorTramaSegura;
 import securevault.consola.utilidades.SecurityUtil;
 
 /**
- * Punto de entrada del Proxy / Firewall de Aplicacion SecureVault-Consola.
  *
  * @author basa2
  */

@@ -6,8 +6,6 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 
 /**
- * Lee una linea desde un flujo de socket imponiendo un limite estricto de
- * bytes para prevenir agotamiento de memoria (DoS).
  *
  * @author basa2
  */

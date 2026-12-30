@@ -14,9 +14,6 @@ import securevault.consola.seguridad.LectorTramaSegura;
 import securevault.consola.utilidades.SecurityUtil;
 
 /**
- * Atiende una conexion TCP entrante aplicando controles perimetrales (timeout,
- * rate limiting, tamano maximo de trama), firma M2M con HmacSHA256 y reenvio
- * al servidor central.
  *
  * @author basa2
  */

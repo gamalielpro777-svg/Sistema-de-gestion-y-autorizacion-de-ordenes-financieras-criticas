@@ -11,8 +11,6 @@ import securevault.consola.seguridad.FirewallRateLimit;
 import securevault.consola.seguridad.LectorTramaSegura;
 
 /**
- * Reverse Proxy TCP concurrente que recibe conexiones del cliente JavaFX y las
- * delega al pool de trabajadores perimetrales.
  *
  * @author basa2
  */
@@ -87,7 +85,6 @@ public class ServidorProxy {
             try {
                 ss.close();
             } catch (IOException e) {
-                // Cierre controlado
             }
         }
         poolHilos.shutdown();
@@ -103,7 +100,6 @@ public class ServidorProxy {
             try {
                 socket.close();
             } catch (IOException e) {
-                // Ignorar error al cerrar socket rechazado
             }
         }
     }

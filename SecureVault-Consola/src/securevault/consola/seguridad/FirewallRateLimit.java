@@ -3,8 +3,6 @@ package securevault.consola.seguridad;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * Controla el limite de peticiones por segundo por direccion IP para mitigar
- * ataques de Denegacion de Servicio (DoS).
  *
  * @author basa2
  */

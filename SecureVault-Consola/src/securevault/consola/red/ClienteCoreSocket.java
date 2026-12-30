@@ -11,8 +11,6 @@ import securevault.consola.modelo.dto.PeticionProxyCore;
 import securevault.consola.seguridad.LectorTramaSegura;
 
 /**
- * Cliente TCP encargado de reenviar las peticiones firmadas hacia
- * SecureVault-Core manteniendo oculta su ubicacion al cliente final.
  *
  * @author basa2
  */
